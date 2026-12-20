@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QR Glass</title>
+  <link rel="stylesheet" href="popup.css">
+  <script src="vendor/qrcode.js" defer></script>
+  <script src="popup.js" defer></script>
+</head>
+<body>
+  <main class="panel">
+    <header class="heading">
+      <img class="brand-icon" src="icons/icon-128.png" width="44" height="44" alt="">
+      <div>
+        <h1>QR Glass</h1>
+        <p id="mode-label">Текущая страница</p>
+      </div>
+    </header>
+
+    <section class="preview" aria-label="Предпросмотр QR-кода">
+      <div class="scan-frame">
+        <img id="qr-image" class="qr-image" alt="QR-код" aria-describedby="save-hint" tabindex="0" draggable="false" hidden>
+        <p id="status" class="status" role="status">Готовим QR-код…</p>
+      </div>
+    </section>
+
+    <p id="source" class="source" hidden></p>
+    <div id="editor" class="editor" hidden>
+      <label for="custom-value">Ссылка или текст</label>
+      <textarea id="custom-value" rows="2" placeholder="Вставьте ссылку или введите текст" spellcheck="false"></textarea>
+    </div>
+    <button id="switch-mode" class="switch-mode" type="button" aria-controls="editor" aria-expanded="false">
+      <span id="switch-label">Другая ссылка</span>
+      <span id="switch-arrow" class="switch-arrow" aria-hidden="true">↗</span>
+    </button>
+    <p id="save-hint" class="save-hint">Правый клик по QR-коду · сохранить PNG</p>
+  </main>
+
+  <div id="save-menu" class="save-menu" hidden>
+    <a id="save-image" download="qr-glass.png">
+      <span aria-hidden="true">↓</span> Скачать PNG
+    </a>
+  </div>
+</body>
+</html>

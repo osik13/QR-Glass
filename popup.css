@@ -1,0 +1,216 @@
+:root {
+  color-scheme: dark;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #f5f6fa;
+  background: #101117;
+  font-synthesis: none;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  width: 376px;
+  margin: 0;
+  padding: 12px;
+  background:
+    radial-gradient(ellipse at 82% -15%, #393956 0, transparent 56%),
+    radial-gradient(ellipse at -25% 94%, #222b3c 0, transparent 49%),
+    #101117;
+}
+
+.panel {
+  display: grid;
+  gap: 14px;
+  padding: 16px;
+  border: 1px solid #ffffff20;
+  border-radius: 23px;
+  background: linear-gradient(153deg, #ffffff12, #ffffff03 46%, #ffffff09), #0c0d13a8;
+  box-shadow: inset 0 1px #ffffff12, 0 12px 32px #0005;
+  backdrop-filter: blur(20px);
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-icon {
+  filter: drop-shadow(0 4px 8px #0006);
+}
+
+h1 {
+  margin: 0;
+  font-size: 23px;
+  line-height: 1.1;
+  font-weight: 700;
+  letter-spacing: -.7px;
+}
+
+.heading p {
+  margin: 4px 0 0;
+  color: #b6b9c9;
+  font-size: 12px;
+}
+
+.preview {
+  display: grid;
+  place-items: center;
+  min-height: 272px;
+  padding: 18px;
+  border: 1px solid #ffffff15;
+  border-radius: 18px;
+  background:
+    radial-gradient(ellipse at 50% 45%, #585f872b, transparent 72%),
+    radial-gradient(circle, #c0c6f02e 1px, transparent 1px) 0 0 / 15px 15px,
+    #08090e9e;
+  box-shadow: inset 0 1px 5px #0005;
+}
+
+.scan-frame {
+  display: grid;
+  place-items: center;
+  width: 234px;
+  height: 234px;
+  background:
+    linear-gradient(#a7b2eb85, #a7b2eb85) top left / 14px 1px,
+    linear-gradient(#a7b2eb85, #a7b2eb85) top left / 1px 14px,
+    linear-gradient(#a7b2eb85, #a7b2eb85) top right / 14px 1px,
+    linear-gradient(#a7b2eb85, #a7b2eb85) top right / 1px 14px,
+    linear-gradient(#a7b2eb85, #a7b2eb85) bottom left / 14px 1px,
+    linear-gradient(#a7b2eb85, #a7b2eb85) bottom left / 1px 14px,
+    linear-gradient(#a7b2eb85, #a7b2eb85) bottom right / 14px 1px,
+    linear-gradient(#a7b2eb85, #a7b2eb85) bottom right / 1px 14px;
+  background-repeat: no-repeat;
+}
+
+.qr-image {
+  display: block;
+  width: 214px;
+  height: 214px;
+  border-radius: 7px;
+  background: #fff;
+  box-shadow: 0 10px 24px #0008;
+  image-rendering: pixelated;
+  cursor: context-menu;
+}
+
+.status {
+  margin: 0;
+  max-width: 190px;
+  color: #c9cce0;
+  font-size: 13px;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.source,
+textarea {
+  border: 1px solid #ffffff19;
+  border-radius: 10px;
+  background: #07081066;
+  color: #d7d9e7;
+  font: 12px/1.5 "Cascadia Mono", Consolas, monospace;
+}
+
+.source {
+  margin: 0;
+  padding: 10px 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.editor {
+  display: grid;
+  gap: 6px;
+}
+
+.editor label {
+  color: #d3d5e5;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+textarea {
+  display: block;
+  width: 100%;
+  min-height: 62px;
+  max-height: 106px;
+  padding: 9px 10px;
+  resize: vertical;
+}
+
+textarea::placeholder { color: #999db2; }
+
+.switch-mode {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 43px;
+  padding: 0 13px;
+  border: 1px solid #aebafa4b;
+  border-radius: 11px;
+  background: linear-gradient(110deg, #737fca50, #a097cb24);
+  color: #f0f0ff;
+  box-shadow: inset 0 1px #ffffff17;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.switch-mode:hover {
+  border-color: #b5c1ff9c;
+  background-color: #7a8dfe2e;
+}
+
+.switch-arrow {
+  color: #c9d0ff;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.save-hint {
+  margin: 0;
+  color: #a6aabc;
+  font-size: 11px;
+  text-align: center;
+}
+
+.save-menu {
+  position: fixed;
+  z-index: 1;
+  padding: 4px;
+  border: 1px solid #aebafa55;
+  border-radius: 11px;
+  background: #202335f5;
+  box-shadow: 0 8px 26px #0008;
+  backdrop-filter: blur(14px);
+}
+
+.save-menu a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 8px 12px;
+  border-radius: 7px;
+  color: #f5f6ff;
+  font-size: 13px;
+  text-decoration: none;
+}
+
+.save-menu a:hover,
+.save-menu a:focus-visible { background: #ffffff19; }
+
+:focus-visible {
+  outline: 2px solid #b6c4ff;
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .switch-mode { transition: none; }
+}
